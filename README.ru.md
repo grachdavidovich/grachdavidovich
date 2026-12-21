@@ -6,9 +6,9 @@
 
 **предприниматель, бывший бизнес-аналитик и скромный вайбкодер**
 
-раньше я писал технические задания для разработчиков. теперь сажусь за компьютер, открываю Codex и сам собираю то, что придумал
+раньше я писал технические задания для разработчиков. теперь открываю Codex и сам делаю то, что придумал
 
-автоматизирую всё, что надоедает делать руками. иногда мне просто интересно, как что-то устроено, а через пару дней у меня уже новый проект
+автоматизирую всё, что мне надоедает делать самому. иногда просто хочется разобраться, как что-то работает, а через пару дней у меня уже новый проект
 
 <pre>
 🤖  ИИ-агенты · Codex · Hermes · MCP
@@ -17,25 +17,21 @@
 📊  Крипта · аналитика · рынки предсказаний
 </pre>
 
-<p>
-  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" height="30" alt="Codex"></a>
-  <a href="https://modelcontextprotocol.io/"><img src="./assets/mcp.svg" height="30" alt="MCP"></a>
-  <a href="https://github.com/Graphify-Labs/graphify"><img src="./assets/graphify.svg" height="30" alt="Graphify"></a>
-  <a href="https://higgsfield.ai/"><img src="./assets/higgsfield.svg" height="30" alt="Higgsfield"></a>
-  <a href="https://github.com/storytold/filmcraft"><img src="./assets/filmcraft.svg" height="30" alt="FilmCraft"></a>
-</p>
-
 <br clear="right">
 
-### 🛠️ что я делаю
-
-делаю сайты, Telegram-ботов и инструменты для ИИ-агентов. один из моих проектов помогает найти свободное место на парковке. другой помогает агентам вспомнить, на чём мы остановились
+<p align="center">
+  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" width="20%" alt="Codex"></a><a
+     href="https://modelcontextprotocol.io/"><img src="./assets/mcp.svg" width="20%" alt="MCP"></a><a
+     href="https://github.com/Graphify-Labs/graphify"><img src="./assets/graphify.svg" width="20%" alt="Graphify"></a><a
+     href="https://higgsfield.ai/"><img src="./assets/higgsfield.svg" width="20%" alt="Higgsfield"></a><a
+     href="https://github.com/storytold/filmcraft"><img src="./assets/filmcraft.svg" width="20%" alt="FilmCraft"></a>
+</p>
 
 ### ♟️ немного обо мне
 
-я родился в Армении. люблю шахматы и хорошие истории. в последнее время пробую себя в режиссуре и снимаю короткие фильмы с помощью ИИ
+родился в Армении, пока живу в России. люблю шахматы и хорошие истории. в последнее время пробую себя в режиссуре - снимаю короткометражки с помощью ИИ
 
-на [моём сайте](https://grachdavidovich.tech/) есть 100 шахматных задач. начнём с мата в два хода?
+на [своём сайте](https://grachdavidovich.tech/) я собрал 100 шахматных задач. сам люблю их решать. присоединяйся!
 
 <p align="center">
   <a href="https://grachdavidovich.tech/"><img src="./assets/knight.gif" width="218" alt="Грач переставляет белого коня. Открыть шахматную задачу"></a>

@@ -17,19 +17,15 @@ I automate whatever I get tired of doing by myself. Sometimes I just want to kno
 📊  Crypto · analytics · prediction markets
 </pre>
 
-<p>
-  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" height="30" alt="Codex"></a>
-  <a href="https://modelcontextprotocol.io/"><img src="./assets/mcp.svg" height="30" alt="MCP"></a>
-  <a href="https://github.com/Graphify-Labs/graphify"><img src="./assets/graphify.svg" height="30" alt="Graphify"></a>
-  <a href="https://higgsfield.ai/"><img src="./assets/higgsfield.svg" height="30" alt="Higgsfield"></a>
-  <a href="https://github.com/storytold/filmcraft"><img src="./assets/filmcraft.svg" height="30" alt="FilmCraft"></a>
-</p>
-
 <br clear="right">
 
-### 🛠️ What I build
-
-I make automations, websites, Telegram bots and tools for AI agents. One of my projects helps drivers find a parking spot. Another helps my agents remember where we left off.
+<p align="center">
+  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" width="20%" alt="Codex"></a><a
+     href="https://modelcontextprotocol.io/"><img src="./assets/mcp.svg" width="20%" alt="MCP"></a><a
+     href="https://github.com/Graphify-Labs/graphify"><img src="./assets/graphify.svg" width="20%" alt="Graphify"></a><a
+     href="https://higgsfield.ai/"><img src="./assets/higgsfield.svg" width="20%" alt="Higgsfield"></a><a
+     href="https://github.com/storytold/filmcraft"><img src="./assets/filmcraft.svg" width="20%" alt="FilmCraft"></a>
+</p>
 
 ### ♟️ A little about me
 
