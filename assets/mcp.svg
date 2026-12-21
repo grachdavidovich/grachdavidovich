@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" role="img" aria-label="MCP">
   <style>
-    @media (max-width: 118px) {
+    @media (max-width: 82px) {
       g { display: none }
       text { font-size: 24px; transform: translate(-16px, 3px) }
     }

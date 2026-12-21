@@ -17,14 +17,12 @@
 📊  Крипта · аналитика · рынки предсказаний
 </pre>
 
-<br clear="right">
-
-<p align="center">
-  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" width="20%" alt="Codex"></a><a
-     href="https://modelcontextprotocol.io/"><img src="./assets/mcp.svg" width="20%" alt="MCP"></a><a
-     href="https://github.com/Graphify-Labs/graphify"><img src="./assets/graphify.svg" width="20%" alt="Graphify"></a><a
-     href="https://higgsfield.ai/"><img src="./assets/higgsfield.svg" width="20%" alt="Higgsfield"></a><a
-     href="https://github.com/storytold/filmcraft"><img src="./assets/filmcraft.svg" width="20%" alt="FilmCraft"></a>
+<p align="left">
+  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" width="13.92%" alt="Codex"></a><a
+     href="https://modelcontextprotocol.io/"><img src="./assets/mcp.svg" width="13.92%" alt="MCP"></a><a
+     href="https://github.com/Graphify-Labs/graphify"><img src="./assets/graphify.svg" width="13.92%" alt="Graphify"></a><a
+     href="https://higgsfield.ai/"><img src="./assets/higgsfield.svg" width="13.92%" alt="Higgsfield"></a><a
+     href="https://github.com/storytold/filmcraft"><img src="./assets/filmcraft.svg" width="13.92%" alt="FilmCraft"></a>
 </p>
 
 ### ♟️ немного обо мне
