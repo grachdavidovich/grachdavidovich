@@ -1,35 +1,39 @@
 **English** · [Русский](https://github.com/grachdavidovich/grachdavidovich/blob/main/README.ru.md)
 
-<a href="https://grachdavidovich.tech/"><img align="right" src="./assets/grach.png" width="28%" alt="A rook and a white chess knight at sunset with Mount Ararat in the distance"></a>
+<a href="https://grachdavidovich.tech/"><img align="right" src="./assets/grach.png" width="28.11%" alt="A rook and a white chess knight at sunset with Mount Ararat in the distance"></a>
 
-### 👋 Hi, I'm Grach
+# 👋 hi, i'm Grach
 
-**Entrepreneur, former business analyst and humble vibe coder**
+**entrepreneur, former business analyst and humble vibe coder**
 
-I used to write specs for developers. Now I open Codex and build those ideas myself.
+i used to write specs for developers.<br>
+now i open Codex and build those ideas myself
 
-I automate whatever I get tired of doing by myself. Sometimes I just want to know how something works, and a couple of days later I have a new project.
+i automate whatever i get tired of doing myself. sometimes i just want to know how something works, and a couple of days later i have a new project
 
 <pre>
 🤖  AI agents · Codex · Hermes · MCP
+
 🧠  LLM Wiki · Graphify · Graphiti
+
 🎬  Higgsfield · ElevenLabs · Blender · FilmCraft
-📊  Crypto · analytics · prediction markets
+
+📊  crypto · analytics · prediction markets
 </pre>
 
 <p align="left">
-  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" width="13.92%" alt="Codex"></a><a
-     href="https://modelcontextprotocol.io/"><img src="./assets/mcp.svg" width="13.92%" alt="MCP"></a><a
-     href="https://github.com/Graphify-Labs/graphify"><img src="./assets/graphify.svg" width="13.92%" alt="Graphify"></a><a
-     href="https://higgsfield.ai/"><img src="./assets/higgsfield.svg" width="13.92%" alt="Higgsfield"></a><a
-     href="https://github.com/storytold/filmcraft"><img src="./assets/filmcraft.svg" width="13.92%" alt="FilmCraft"></a>
+  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" width="13.90%" alt="Codex"></a><a
+     href="https://modelcontextprotocol.io/"><img src="./assets/mcp.svg" width="13.90%" alt="MCP"></a><a
+     href="https://github.com/Graphify-Labs/graphify"><img src="./assets/graphify.svg" width="13.90%" alt="Graphify"></a><a
+     href="https://higgsfield.ai/"><img src="./assets/higgsfield.svg" width="13.90%" alt="Higgsfield"></a><a
+     href="https://github.com/storytold/filmcraft"><img src="./assets/filmcraft.svg" width="13.90%" alt="FilmCraft"></a>
 </p>
 
-### ♟️ A little about me
+### ♟️ a little about me
 
-Born in Armenia, live in Russia for now. I love chess and a good story. Lately I've been trying my hand at directing short films with AI.
+i was born in Armenia and live in Russia for now. i love chess and a good story. lately i've been trying my hand at directing short films with AI
 
-I've put 100 chess puzzles on [my website](https://grachdavidovich.tech/). Love to solve chess puzzles. Join too!
+i've put 100 chess puzzles on [my website](https://grachdavidovich.tech/). i love solving them. join in!
 
 <p align="center">
   <a href="https://grachdavidovich.tech/"><img src="./assets/knight.gif" width="218" alt="A rook moves a white knight. Try a chess puzzle"></a>
