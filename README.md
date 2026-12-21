@@ -8,7 +8,7 @@
 
 I used to write specs for developers. Now I open Codex and build those ideas myself.
 
-I automate whatever I get tired of doing by hand. Sometimes I just want to know how something works, and a couple of days later I have a new project.
+I automate whatever I get tired of doing by myself. Sometimes I just want to know how something works, and a couple of days later I have a new project.
 
 <pre>
 🤖  AI agents · Codex · Hermes · MCP
@@ -29,13 +29,13 @@ I automate whatever I get tired of doing by hand. Sometimes I just want to know 
 
 ### 🛠️ What I build
 
-I make websites, Telegram bots and tools for AI agents. One of my projects helps drivers find a parking spot. Another helps my agents remember where we left off.
+I make automations, websites, Telegram bots and tools for AI agents. One of my projects helps drivers find a parking spot. Another helps my agents remember where we left off.
 
 ### ♟️ A little about me
 
-I was born in Armenia. I love chess and a good story. Lately I've been trying my hand at directing short films with AI.
+Born in Armenia, live in Russia for now. I love chess and a good story. Lately I've been trying my hand at directing short films with AI.
 
-I've put 100 chess puzzles on [my website](https://grachdavidovich.tech/). Want to try a mate in two?
+I've put 100 chess puzzles on [my website](https://grachdavidovich.tech/). Love to solve chess puzzles. Join too!
 
 <p align="center">
   <a href="https://grachdavidovich.tech/"><img src="./assets/knight.gif" width="218" alt="A rook moves a white knight. Try a chess puzzle"></a>
