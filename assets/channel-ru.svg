@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="36" viewBox="0 0 100 36" role="img" aria-label="Канал">
+  <rect width="100" height="36" rx="18" fill="#C8B3FA"/>
+  <g transform="translate(13 8) scale(.83)" fill="none" stroke="#211D33" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+    <path d="M3 10v5h4l12 5V4L7 10zm4 0v5l2 5h3l-1-3m11-7v4"/>
+  </g>
+  <text x="41" y="23" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#211D33">Канал</text>
+</svg>

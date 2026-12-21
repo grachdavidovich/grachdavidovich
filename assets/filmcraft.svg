@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="30" viewBox="0 0 103 30" role="img" aria-label="FilmCraft">
+  <rect width="103" height="30" rx="8" fill="#FFAC9B"/>
+  <g transform="translate(8 6) scale(.75)" fill="none" stroke="#211D33" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+    <rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M7 4v16M17 4v16M3 10h4m10 0h4M3 15h4m10 0h4M7 12h10"/>
+  </g>
+  <text x="32" y="20" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#211D33">FilmCraft</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="30" viewBox="0 0 103 30" role="img" aria-label="Graphify">
+  <rect width="103" height="30" rx="8" fill="#FFBD8A"/>
+  <g transform="translate(8 6) scale(.75)" fill="none" stroke="#211D33" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+    <path d="m7 10 3-4m4 0 4 9M8 13l7 3"/><circle cx="12" cy="4.5" r="2.5"/><circle cx="5" cy="12" r="2.5"/><circle cx="18" cy="17" r="3"/>
+  </g>
+  <text x="32" y="20" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#211D33">Graphify</text>
+</svg>
