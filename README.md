@@ -4,7 +4,7 @@
 
 # 👋 hi, i'm Grach
 
-**entrepreneur, former business analyst and humble vibe coder**
+**product builder, former business analyst and humble vibe coder**
 
 i used to write specs for developers.<br>
 now i open Codex and build those ideas myself
