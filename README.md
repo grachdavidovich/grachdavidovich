@@ -2,7 +2,7 @@
 
 <a href="https://grachdavidovich.tech/"><img align="right" src="./assets/grach.png" width="28%" alt="A rook and a white chess knight at sunset with Mount Ararat in the distance"></a>
 
-### 👋 Hi, I'm Grach Davidovich
+### 👋 Hi, I'm Grach
 
 **Entrepreneur, former business analyst and humble vibe coder**
 
