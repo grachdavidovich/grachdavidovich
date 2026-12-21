@@ -42,7 +42,7 @@
 </p>
 
 <p align="center">
-  <a href="https://grachdavidovich.tech/"><img src="./assets/portfolio-ru.svg" height="36" alt="Портфолио"></a>
-  <a href="https://t.me/grachdavidovich"><img src="./assets/channel-ru.svg" height="36" alt="Канал в Telegram"></a>
-  <a href="https://t.me/bet_on_life"><img src="./assets/contact-ru.svg" height="36" alt="Написать мне в Telegram"></a>
+  <a href="https://t.me/grachdavidovich"><img src="./assets/channel-ru.svg" height="28" alt="Канал в Telegram"></a>
+  <a href="https://grachdavidovich.tech/"><img src="./assets/portfolio-ru.svg" height="28" alt="Сайт"></a>
+  <a href="https://t.me/bet_on_life"><img src="./assets/contact-ru.svg" height="28" alt="Написать мне в Telegram"></a>
 </p>

@@ -42,7 +42,7 @@ I've put 100 chess puzzles on [my website](https://grachdavidovich.tech/). Love 
 </p>
 
 <p align="center">
-  <a href="https://grachdavidovich.tech/"><img src="./assets/portfolio.svg" height="36" alt="Portfolio"></a>
-  <a href="https://t.me/grachdavidovich"><img src="./assets/channel.svg" height="36" alt="Telegram channel"></a>
-  <a href="https://t.me/bet_on_life"><img src="./assets/contact.svg" height="36" alt="Message me on Telegram"></a>
+  <a href="https://t.me/grachdavidovich"><img src="./assets/channel.svg" height="28" alt="Telegram channel"></a>
+  <a href="https://grachdavidovich.tech/"><img src="./assets/portfolio.svg" height="28" alt="Website"></a>
+  <a href="https://t.me/bet_on_life"><img src="./assets/contact.svg" height="28" alt="Message me on Telegram"></a>
 </p>

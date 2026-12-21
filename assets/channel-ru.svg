@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100" height="36" viewBox="0 0 100 36" role="img" aria-label="Канал">
-  <rect width="100" height="36" rx="18" fill="#C8B3FA"/>
-  <g transform="translate(13 8) scale(.83)" fill="none" stroke="#211D33" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
-    <path d="M3 10v5h4l12 5V4L7 10zm4 0v5l2 5h3l-1-3m11-7v4"/>
-  </g>
-  <text x="41" y="23" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#211D33">Канал</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="28" viewBox="0 0 77 28" role="img" aria-label="Канал">
+  <rect x=".5" y=".5" width="76" height="27" rx="7" fill="#26A5E4" stroke="#26A5E4"/>
+  <circle cx="15" cy="14" r="8" fill="#fff"/>
+  <path fill="#26A5E4" d="M10.1 13.6 19 10c.5-.2.9.1.8.7l-1.4 7c-.1.55-.5.65-.97.34l-3.24-2.39c-.42-.31-.39-.58-.07-.88l3.42-3.07c.2-.18.06-.27-.17-.12l-4.51 2.82c-.28.18-.55.21-.86.11l-1.9-.6c-.52-.17-.5-.47 0-.71Z"/>
+  <text x="29" y="18.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#fff">Канал</text>
 </svg>
