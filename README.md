@@ -36,7 +36,7 @@ i was born in Armenia and live in Russia for now. i love chess and a good story.
 i've put 100 chess puzzles on [my website](https://grachdavidovich.tech/). i love solving them. join in!
 
 <p align="center">
-  <a href="https://grachdavidovich.tech/"><img src="./assets/knight.gif" width="218" alt="A rook moves a white knight. Try a chess puzzle"></a>
+  <a href="https://grachdavidovich.tech/"><img src="./assets/last-move.webp" width="100%" alt="a queen sacrifice and a pawn promotion at sunset over Yerevan. try a chess puzzle"></a>
 </p>
 
 <p align="center">

@@ -38,7 +38,7 @@
 на [своём сайте](https://grachdavidovich.tech/) я собрал 100 шахматных задач. сам люблю их решать. присоединяйся!
 
 <p align="center">
-  <a href="https://grachdavidovich.tech/"><img src="./assets/knight.gif" width="218" alt="Грач переставляет белого коня. Открыть шахматную задачу"></a>
+  <a href="https://grachdavidovich.tech/"><img src="./assets/last-move.webp" width="100%" alt="жертва ферзя и превращение пешки на фоне закатного Еревана. открыть шахматную задачу"></a>
 </p>
 
 <p align="center">
